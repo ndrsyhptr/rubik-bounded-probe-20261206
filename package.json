@@ -1,0 +1,8 @@
+{
+  "name": "rubik-two-phase-bounded-probes",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Deterministic bounded-probe two-phase cube solver for make.fun rubiks-cube-solver-01-run-20261206",
+  "license": "MIT"
+}
