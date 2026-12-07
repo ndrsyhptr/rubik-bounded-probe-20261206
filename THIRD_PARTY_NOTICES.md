@@ -8,7 +8,7 @@
 - SHA-256 of the copied file: `d2290b47ccf0619ac9937d404ad2762eb0b9306d55a44b95be2f5a770a7ed550`
 - Upstream README declares the work under GPLv3 (Copyright (C) 2023 Shuang Chen)
   and MIT (Copyright (c) 2023 Chen Shuang); the full GPLv3 text from the package
-  is kept in `LICENSE`, and the MIT text is reproduced below.
+  is kept in `LICENSE-GPL3.txt`, and the MIT text is reproduced below.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
