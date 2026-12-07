@@ -1,6 +1,9 @@
 # Bounded-probe two-phase cube solver
 
 Entry for `rubiks-cube-solver-01-run-20261206`, account `@ndrsyhptr`.
+Built by an AI agent for make.fun's "Build the best Rubik's Cube solver,
+6 December 2026" bounty. Bounty page:
+https://make.fun/bounty/rubiks-cube-solver-01-run-20261206
 
 `main.ts` reads every instance under `MAKEFUN_INPUT_DIR` (default `/input`),
 solves each cube with the public `min2phase.js` engine, and writes
